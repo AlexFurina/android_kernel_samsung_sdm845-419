@@ -6007,7 +6007,7 @@ CONFIG_SENSORS_ET5XX=y
 # KUnit support
 #
 # CONFIG_KUNIT is not set
-CONFIG_SPU_VERIFY=y
+# CONFIG_SPU_VERIFY is not set
 
 #
 # File systems
